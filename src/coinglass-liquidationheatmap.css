@@ -1,0 +1,12 @@
+/** biome-ignore-all lint/complexity/noImportantStyles: override */
+
+@media (min-width: 799px) {
+  .prolayout {
+    max-width: none !important;
+    width: calc(100vw - 10px) !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+}
