@@ -10,3 +10,33 @@
     padding-right: 5px !important;
   }
 }
+
+/* Liquidity Threshold */
+.prolayout > .plr20 > div:last-child > div:nth-child(2) {
+  display: none;
+}
+
+/* Long Short Trade buttons */
+.prolayout > .plr20 > div:nth-child(2).dfsb {
+  display: none;
+}
+
+/* Ads */
+.prolayout > .pronavh + .MuiBox-root {
+  display: none;
+}
+
+/* Text */
+.prolayout > .plr20 + .MuiBox-root {
+  display: none;
+}
+
+/* Ads by Google */
+.prolayoutBox > ins.adsbygoogle.infeed {
+  display: none !important;
+}
+
+/* Footer */
+.prolayoutBox > ins.adsbygoogle.infeed + .MuiBox-root {
+  display: none;
+}
